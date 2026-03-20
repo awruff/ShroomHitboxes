@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "shroomhitboxes",
+	"version": "${version}",
+	"name": "ShroomHitboxes",
+	"description": "Gives Mushrooms a normal sized hitbox.",
+	"authors": [
+		"awruff"
+	],
+	"contact": {
+		"homepage": "https://awruff.pages.gay/",
+		"sources": "https://github.com/awruff/ShroomHitboxes"
+	},
+	"license": "Unlicense",
+	"icon": "assets/shroomhitboxes/icon.png",
+	"environment": "client",
+	"mixins": [
+		"shroomhitboxes.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21"
+	}
+}

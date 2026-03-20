@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "awruff.shroomhitboxes.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"MushroomBlockMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
